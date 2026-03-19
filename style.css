@@ -1,0 +1,141 @@
+/* FONDO SUAVE Y COLORIDO */
+body {
+    font-family: Arial;
+    background: rgb(68, 3, 153);
+}
+
+/* ENCABEZADO */
+header {
+    background: #4338dd;
+    color: rgb(30, 2, 134);
+    text-align: center;
+    padding: 15px;
+}
+
+/* MENÚ */
+nav {
+    background: #5aa2ff;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    margin: 10px;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #1f0788;
+}
+
+/* SECCIONES */
+section {
+    background: rgb(5, 63, 170);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 800px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+
+/* TÍTULOS */
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* GALERÍA */
+#galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* IMÁGENES */
+img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* CALCULADORAS BIEN ARREGLADAS */
+.caja {
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #398aa3;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #0d59ca;
+}
+
+/* INPUTS */
+input {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #26028a;
+    font-size: 14px;
+}
+
+/* BOTÓN */
+button {
+    background: #4a90e2;
+    color: rgb(10, 8, 14);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #19b7bd;
+}
+
+/* RESULTADOS */
+#res, #resultadoIMC {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #183b70;
+}
+
+/* EVENTOS */
+.eventos {
+    max-width: 500px;
+    margin: auto;
+}
+
+.eventos li {
+    list-style: none;
+    background: #082f55;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.eventos li:hover {
+    background: #bfe0ff;
+}
+.contenedor{
+    display: flex;
+    min-height: 100vh;
+}
